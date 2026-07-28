@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+      xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
+
+<body>
+
+<div th:fragment="sidebar">
+
+    <div class="d-flex flex-column flex-shrink-0 p-3 text-white bg-dark"
+         style="width:260px; min-height:100vh;">
+
+        <a th:href="@{/employees}"
+           class="d-flex align-items-center mb-3 mb-md-0 me-md-auto text-white text-decoration-none">
+
+            <i class="bi bi-shield-lock-fill fs-3 me-2"></i>
+
+            <span class="fs-4 fw-bold">
+
+                SentinelHR
+
+            </span>
+
+        </a>
+
+        <hr>
+
+        <ul class="nav nav-pills flex-column mb-auto">
+
+            <li class="nav-item">
+
+                <a th:href="@{/employees}"
+                   class="nav-link text-white">
+
+                    <i class="bi bi-speedometer2 me-2"></i>
+
+                    Dashboard
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a th:href="@{/employees}"
+                   class="nav-link text-white">
+
+                    <i class="bi bi-people-fill me-2"></i>
+
+                    Employees
+
+                </a>
+
+            </li>
+
+            <li sec:authorize="hasRole('ADMIN')">
+
+                <a href="#"
+                   class="nav-link text-white">
+
+                    <i class="bi bi-person-lock me-2"></i>
+
+                    User Management
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="#"
+                   class="nav-link text-white">
+
+                    <i class="bi bi-bar-chart-fill me-2"></i>
+
+                    Reports
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="#"
+                   class="nav-link text-white">
+
+                    <i class="bi bi-gear-fill me-2"></i>
+
+                    Settings
+
+                </a>
+
+            </li>
+
+        </ul>
+
+        <hr>
+
+        <form th:action="@{/logout}"
+              method="post">
+
+            <button class="btn btn-danger w-100">
+
+                <i class="bi bi-box-arrow-right"></i>
+
+                Logout
+
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>

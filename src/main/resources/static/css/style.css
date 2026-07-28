@@ -1,0 +1,80 @@
+:root{
+
+    --primary:#0F172A;
+    --secondary:#2563EB;
+    --success:#22C55E;
+    --danger:#DC2626;
+    --light:#F8FAFC;
+    --border:#E2E8F0;
+    --text:#1E293B;
+
+}
+
+body{
+
+    background:var(--light);
+    font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;
+    color:var(--text);
+
+}
+
+.card{
+
+    border:none;
+    border-radius:14px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.btn-primary{
+
+    background:var(--secondary);
+    border:none;
+
+}
+
+.btn-primary:hover{
+
+    background:#1D4ED8;
+
+}
+
+.table{
+
+    border-radius:10px;
+    overflow:hidden;
+
+}
+
+.table thead{
+
+    background:var(--primary);
+    color:white;
+
+}
+
+.navbar{
+
+    background:var(--primary);
+
+}
+
+.navbar-brand{
+
+    color:white !important;
+    font-weight:bold;
+
+}
+
+.nav-link{
+
+    color:white !important;
+
+}
+
+.page-title{
+
+    font-weight:700;
+    margin-bottom:20px;
+
+}
